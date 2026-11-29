@@ -1,66 +1,59 @@
-import java.io.BufferedReader;
-import java.io.IOException;
-import java.io.InputStreamReader;
-import java.util.ArrayList;
-import java.util.Stack;
-import java.util.StringTokenizer;
+import java.io.*;
+import java.util.*;
+
 
 public class Main {
-    static int N,E,count;
-    static boolean[] v;
-    static ArrayList<Integer>[] graph;
 
+    static List<List<Integer>> graph;
+    static boolean[] visited;
+    static int N;
+    static int M;
+    static int count;
 
-    public static void main(String[] args) throws IOException {
-
+    public static void main(String[] args) throws IOException{
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-        StringTokenizer st = new StringTokenizer(br.readLine());
+        StringTokenizer st;
 
-        N = Integer.parseInt(st.nextToken());
-        graph = new ArrayList[N+1];
-        v = new boolean[N+1];
+        N = Integer.parseInt(br.readLine()); // 정점
+        M = Integer.parseInt(br.readLine()); // 간선
 
-        for (int i = 1; i < N+1; i++) {
-            graph[i] = new ArrayList<>();
+        graph = new ArrayList<>();
+        visited = new boolean[N+1];
+
+        for (int i = 0; i <= N ; i++) {
+            graph.add(new ArrayList<>());
         }
 
-        st = new StringTokenizer(br.readLine());
-        E = Integer.parseInt(st.nextToken());
-
-
-
-        for (int i = 1; i < E+1; i++) {
+        for (int i = 0; i < M; i++) {
             st = new StringTokenizer(br.readLine());
-            int start = Integer.parseInt(st.nextToken());
-            int end = Integer.parseInt(st.nextToken());
+            int a = Integer.parseInt(st.nextToken());
+            int b = Integer.parseInt(st.nextToken());
 
-            graph[start].add(end);
-            graph[end].add(start);
+            graph.get(a).add(b);
+            graph.get(b).add(a);
         }
-        DFS(1);
+
+        count = 0;
+        bfs(1);
         System.out.println(count);
 
     }
 
-    public static void DFS(int N){
-        Stack<Integer> stack = new Stack<>();
-        stack.push(N);
-        v[N] = true;
+    public static void bfs(int start) {
+        Deque<Integer> q = new ArrayDeque<>();
+        q.add(start);
+        visited[start] = true;
 
-        while (!stack.isEmpty()){
-            int current = stack.pop();
-            for (int node : graph[current]) {
-                if(!v[node]) {
-                    stack.push(node);//연결된 노드
-                    v[node] = true;
+        while (!q.isEmpty()) {
+            int cur = q.poll();
+            for (int next : graph.get(cur)) {
+                if (!visited[next]) {
+                    q.add(next);
+                    visited[next] = true;
                     count ++;
                 }
             }
         }
-
-
-
-
     }
 
 }
