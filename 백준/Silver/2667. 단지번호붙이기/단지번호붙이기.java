@@ -1,84 +1,84 @@
-import java.awt.image.ImageProducer;
-import java.io.BufferedReader;
-import java.io.BufferedWriter;
-import java.io.IOException;
-import java.io.InputStreamReader;
-import java.io.OutputStreamWriter;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
+
+import java.util.*;
+import java.io.*;
+
 
 public class Main {
+    static int N;
     static int[][] map;
-    static boolean[][] v;
-    static int count = 0, number = 0 ;// 총 단지 수
-    static int x[] = {-1, 1, 0, 0}; // row
-    static int y[] = {0, 0, -1, 1}; // col
-    static int size;
+    static boolean[][] visited;
 
-
-
-    public static void main(String[] args) throws IOException {
+    public static void main(String[] args) throws IOException{
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-        BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
+        N = Integer.parseInt(br.readLine());
 
-        size = Integer.parseInt(br.readLine());
-        map = new int[size][size];
-        v = new boolean[size][size];
-        List<Integer> list = new ArrayList<>();
+        StringBuilder sb = new StringBuilder();
 
-        for (int i = 0; i < size; i++) {
-            String line = br.readLine();
-            for (int j = 0; j < size; j++) {
-                map[i][j] = line.charAt(j) - '0'; // '1' → 1, '0' → 0 으로 변환
+        map = new int[N][N];
+        visited = new boolean[N][N];
+
+        for (int i = 0; i < N; i++) {
+            String row = br.readLine();
+            for (int j = 0; j < N; j++) {
+                map[i][j] = row.charAt(j) - '0';
             }
         }
 
+        int total = 0;
+        ArrayList<Integer> danji = new ArrayList<>();
 
-        for(int i=0; i<size; i++) {
-            for(int j=0; j<size; j++) {
-
-                if(v[i][j] == false && map[i][j] == 1) {
-                    count = 0; // 단지 집 개수
-                    number++; // 단지 번호 증가
-                    DFS(i, j);
-                    list.add(count); //해당 단지의 집 수 저장
+        for (int i = 0; i < N; i++) {
+            for (int j = 0; j < N; j++) {
+                if (!visited[i][j] && map[i][j] == 1) {
+                    total ++;
+                    danji.add(bfs(i,j));
                 }
             }
         }
 
-        Collections.sort(list);
-        bw.append(number + "\n");
-        for(int num : list) {
-            bw.append(num + "\n");
+        Collections.sort(danji);
+        
+        sb.append(total).append("\n");
+        for (int num : danji) {
+            sb.append(num).append("\n");
         }
-        bw.flush();
-        bw.close();
+
+        System.out.println(sb);
+
     }
 
+    public static int bfs(int x, int y) {
 
-    public static void DFS(int i, int j){
-        map[i][j] = number; // 방문한 집 표시
-        v[i][j] = true;
-        count ++;
+        Deque<int[]> q = new ArrayDeque<>();
+        int count = 0;
+        q.add(new int[]{x, y});
+        visited[x][y] = true;
+        count++;
 
+        int[] dx = {-1, 1, 0, 0};
+        int[] dy = {0, 0, -1, 1};
 
-        for(int k=0; k<x.length; k++) {
-            int ix = i + x[k];
-            int jy = j + y[k];
+        while (!q.isEmpty()) {
 
-            if(ix >= 0 && ix < size && jy >= 0 && jy < size) {
-                if(map[ix][jy] == 1 && !v[ix][jy]) {
-                    DFS(ix, jy); // 연결 되어있는 단지 탐색
+            int[] cur = q.poll();
+            int cx = cur[0];
+            int cy = cur[1];
+
+            for (int i = 0; i < 4; i++) {
+                int nx = cx + dx[i];
+                int ny = cy + dy[i];
+
+                if (nx >= 0 && nx < N && ny >= 0 && ny < N && !visited[nx][ny]
+                    && map[nx][ny] == 1) {
+                    count++;
+                    visited[nx][ny] = true;
+                    q.add(new int[]{nx, ny});
                 }
             }
         }
+
+        return count;
+
     }
-
-
 
 }
-
-
-
-
