@@ -1,97 +1,86 @@
-import java.io.BufferedReader;
-import java.io.IOException;
-import java.io.InputStreamReader;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.LinkedList;
-import java.util.List;
-import java.util.Queue;
-import java.util.Stack;
-import java.util.StringTokenizer;
+
+import java.io.*;
+import java.util.*;
+
 
 public class Main {
-
-
-    static int N, E, V;
-    static ArrayList<Integer>[] graph;
+    static List<List<Integer>> graph;
     static boolean[] visited;
+    static StringBuilder sb;
 
-    public static void main(String[] args) throws IOException {
+    public static void main(String[] args) throws IOException{
 
+        //첫째 줄에 정점의 개수 N(1 ≤ N ≤ 1,000), 간선의 개수 M(1 ≤ M ≤ 10,000), 탐색을 시작할 정점의 번호 V가 주어진다.
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
         StringTokenizer st = new StringTokenizer(br.readLine());
+        sb = new StringBuilder();
 
-        N = Integer.parseInt(st.nextToken());
-        E = Integer.parseInt(st.nextToken());
-        V = Integer.parseInt(st.nextToken());
+        int N = Integer.parseInt(st.nextToken());
+        visited = new boolean[N+1];
+        int M = Integer.parseInt(st.nextToken());
+        int start = Integer.parseInt(st.nextToken());
 
-        graph = new ArrayList[N + 1];
-        visited = new boolean[N + 1];
+        graph = new ArrayList<>();
 
-        for (int i = 1; i < N + 1; i++) {
-            graph[i] = new ArrayList<>();
+        for (int i = 0; i <= N; i++) { //	정점의 연결 정보를 저장할 공간 생성
+            graph.add(new ArrayList<>());
         }
 
-        for (int i = 0; i < E; i++) {
+        for (int i = 0; i < M; i++) {
             st = new StringTokenizer(br.readLine());
-            int start = Integer.parseInt(st.nextToken());
-            int end = Integer.parseInt(st.nextToken());
+            int a = Integer.parseInt(st.nextToken());
+            int b = Integer.parseInt(st.nextToken());
 
-            graph[start].add(end);
-            graph[end].add(start);
+            graph.get(a).add(b);
+            graph.get(b).add(a);
         }
+
         for (int i = 1; i <= N; i++) {
-            Collections.sort(graph[i]);
+            Collections.sort(graph.get(i));
         }
+        
 
-        DFS(V);
-        System.out.println();
-        BFS(V);
+        dfs(start);
+        sb.append("\n");
+        Arrays.fill(visited,false);
+
+        bfs(start);
+        System.out.println(sb);
 
 
     }
 
-    public static void DFS(int num) {
-        Stack<Integer> stack = new Stack<>();
-        stack.push(num);
-//        visited[num] = true;
-
-        while (!stack.isEmpty()) {
-            int current = stack.pop();
-
-            // 여기서 방문 체크 및 출력
-            if (!visited[current]) {
-                visited[current] = true;
-                System.out.print(current + " ");
-
-                List<Integer> neighbors = graph[current];
-                for (int i = neighbors.size() - 1; i >= 0; i--) {
-                    int node = neighbors.get(i);
-                    if (!visited[node]) {
-                        stack.push(node);
-                    }
-                }
+    public static void dfs(int cur) {
+        visited[cur] = true;
+        sb.append(cur).append(" ");
+        for (int next : graph.get(cur)) {
+            if (!visited[next]) {
+                dfs(next);
             }
         }
     }
 
-    public static void BFS(int num) {
-        Queue<Integer> queue = new LinkedList<>();
-        boolean[] visitedBFS = new boolean[N + 1];  // BFS용 visited 별도 선언
+    public static void bfs(int start) {
+        Deque<Integer> q = new ArrayDeque<>();
+        q.add(start);
+        visited[start] = true;
+        sb.append(start).append(" ");
 
-        queue.offer(num);
-        visitedBFS[num] = true;
-
-        while (!queue.isEmpty()) {
-            int current = queue.poll();
-            System.out.print(current + " ");
-
-            for (int neighbor : graph[current]) {
-                if (!visitedBFS[neighbor]) {
-                    queue.offer(neighbor);
-                    visitedBFS[neighbor] = true;
+        while (!q.isEmpty()) {
+            int cur = q.poll();
+            for (int next : graph.get(cur)) {
+                if (!visited[next]) {
+                    q.add(next);
+                    visited[next] = true;
+                    sb.append(next).append(" ");
                 }
             }
         }
+
+
+
+
+
     }
+
 }
