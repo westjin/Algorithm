@@ -64,6 +64,7 @@
 | 2468 | [안전 영역](https://www.acmicpc.net/problem/2468) | 미분류 | 2026-11-29 | ✅ |
 | 2512 | [예산](https://www.acmicpc.net/problem/2512) | 미분류 | 2025-04-05 | ✅ |
 | 2579 | [계단 오르기](https://www.acmicpc.net/problem/2579) | 미분류 | 2025-04-23 | ✅ |
+| 2583 | [영역 구하기](https://www.acmicpc.net/problem/2583) | 미분류 | 2026-12-04 | ✅ |
 | 2606 | [바이러스](https://www.acmicpc.net/problem/2606) | 미분류 | 2026-11-29 | ✅ |
 | 2630 | [색종이 만들기](https://www.acmicpc.net/problem/2630) | 미분류 | 2025-05-05 | ✅ |
 | 2667 | [단지번호붙이기](https://www.acmicpc.net/problem/2667) | 미분류 | 2026-11-29 | ✅ |
