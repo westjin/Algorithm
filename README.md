@@ -30,6 +30,7 @@
 | 11279 | [최대 힙](https://www.acmicpc.net/problem/11279) | 미분류 | 2025-03-28 | ✅ |
 | 11286 | [절댓값 힙](https://www.acmicpc.net/problem/11286) | 미분류 | 2025-01-01 | ✅ |
 | 11399 | [ATM](https://www.acmicpc.net/problem/11399) | 미분류 | 2025-01-04 | ✅ |
+| 11403 | [경로 찾기](https://www.acmicpc.net/problem/11403) | 미분류 | 2026-12-04 | ✅ |
 | 11659 | [구간 합 구하기 4](https://www.acmicpc.net/problem/11659) | 미분류 | 2024-12-12 | ✅ |
 | 11722 | [가장 긴 감소하는 부분 수열](https://www.acmicpc.net/problem/11722) | 미분류 | 2025-04-23 | ✅ |
 | 11723 | [집합](https://www.acmicpc.net/problem/11723) | 미분류 | 2025-06-11 | ✅ |
