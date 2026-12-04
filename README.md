@@ -33,10 +33,11 @@
 | 11659 | [구간 합 구하기 4](https://www.acmicpc.net/problem/11659) | 미분류 | 2024-12-12 | ✅ |
 | 11722 | [가장 긴 감소하는 부분 수열](https://www.acmicpc.net/problem/11722) | 미분류 | 2025-04-23 | ✅ |
 | 11723 | [집합](https://www.acmicpc.net/problem/11723) | 미분류 | 2025-06-11 | ✅ |
-| 11724 | [연결 요소의 개수](https://www.acmicpc.net/problem/11724) | 미분류 | 2025-01-06 | ✅ |
+| 11724 | [연결 요소의 개수](https://www.acmicpc.net/problem/11724) | 미분류 | 2026-11-29 | ✅ |
 | 11726 | [2×n 타일링](https://www.acmicpc.net/problem/11726) | 미분류 | 2025-04-22 | ✅ |
 | 1182 | [부분수열의 합](https://www.acmicpc.net/problem/1182) | 미분류 | 2025-06-09 | ✅ |
-| 1260 | [DFS와 BFS](https://www.acmicpc.net/problem/1260) | 미분류 | 2025-04-09 | ✅ |
+| 11866 | [요세푸스 문제 0](https://www.acmicpc.net/problem/11866) | 미분류 | 2026-11-27 | ✅ |
+| 1260 | [DFS와 BFS](https://www.acmicpc.net/problem/1260) | 미분류 | 2026-11-29 | ✅ |
 | 12891 | [DNA 비밀번호](https://www.acmicpc.net/problem/12891) | 미분류 | 2025-01-01 | ✅ |
 | 13305 | [주유소](https://www.acmicpc.net/problem/13305) | 미분류 | 2025-06-05 | ✅ |
 | 1427 | [소트인사이드](https://www.acmicpc.net/problem/1427) | 미분류 | 2025-01-02 | ✅ |
@@ -56,15 +57,20 @@
 | 1992 | [쿼드트리](https://www.acmicpc.net/problem/1992) | 미분류 | 2025-05-06 | ✅ |
 | 2018 | [수들의 합 5](https://www.acmicpc.net/problem/2018) | 미분류 | 2024-12-29 | ✅ |
 | 2164 | [카드2](https://www.acmicpc.net/problem/2164) | 미분류 | 2025-01-01 | ✅ |
-| 2178 | [미로 탐색](https://www.acmicpc.net/problem/2178) | 미분류 | 2025-01-09 | ✅ |
+| 2178 | [미로 탐색](https://www.acmicpc.net/problem/2178) | 미분류 | 2026-11-29 | ✅ |
+| 2346 | [풍선 터뜨리기](https://www.acmicpc.net/problem/2346) | 미분류 | 2026-11-27 | ✅ |
+| 24511 | [queuestack](https://www.acmicpc.net/problem/24511) | 미분류 | 2026-11-29 | ✅ |
+| 2468 | [안전 영역](https://www.acmicpc.net/problem/2468) | 미분류 | 2026-11-29 | ✅ |
 | 2512 | [예산](https://www.acmicpc.net/problem/2512) | 미분류 | 2025-04-05 | ✅ |
 | 2579 | [계단 오르기](https://www.acmicpc.net/problem/2579) | 미분류 | 2025-04-23 | ✅ |
-| 2606 | [바이러스](https://www.acmicpc.net/problem/2606) | 미분류 | 2025-04-05 | ✅ |
+| 2606 | [바이러스](https://www.acmicpc.net/problem/2606) | 미분류 | 2026-11-29 | ✅ |
 | 2630 | [색종이 만들기](https://www.acmicpc.net/problem/2630) | 미분류 | 2025-05-05 | ✅ |
-| 2667 | [단지번호붙이기](https://www.acmicpc.net/problem/2667) | 미분류 | 2025-04-09 | ✅ |
+| 2667 | [단지번호붙이기](https://www.acmicpc.net/problem/2667) | 미분류 | 2026-11-29 | ✅ |
 | 2751 | [수 정렬하기 2](https://www.acmicpc.net/problem/2751) | 미분류 | 2025-01-06 | ✅ |
 | 2805 | [나무 자르기](https://www.acmicpc.net/problem/2805) | 미분류 | 2025-05-18 | ✅ |
+| 28279 | [덱 2](https://www.acmicpc.net/problem/28279) | 미분류 | 2026-11-27 | ✅ |
 | 3005 | [크로스워드 퍼즐 쳐다보기](https://www.acmicpc.net/problem/3005) | 미분류 | 2025-06-24 | ✅ |
+| 4963 | [섬의 개수](https://www.acmicpc.net/problem/4963) | 미분류 | 2026-12-04 | ✅ |
 | 8911 | [거북이](https://www.acmicpc.net/problem/8911) | 미분류 | 2025-05-08 | ✅ |
 | 9095 | [1， 2， 3 더하기](https://www.acmicpc.net/problem/9095) | 미분류 | 2025-04-22 | ✅ |
 
@@ -118,6 +124,7 @@
 | 164673 | [조건에 부합하는 중고거래 댓글 조회하기](https://school.programmers.co.kr/learn/courses/30/lessons/164673) | 미분류 | 2026-08-08 | ✅ |
 | 172928 | [공원 산책](https://school.programmers.co.kr/learn/courses/30/lessons/172928) | 미분류 | 2026-09-29 | ✅ |
 | 293259 | [잡은 물고기의 평균 길이 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/293259) | 미분류 | 2026-09-27 | ✅ |
+| 42576 | [완주하지 못한 선수](https://school.programmers.co.kr/learn/courses/30/lessons/42576) | 미분류 | 2026-11-08 | ✅ |
 | 42748 | [K번째수](https://school.programmers.co.kr/learn/courses/30/lessons/42748) | 미분류 | 2025-02-04 | ✅ |
 | 42840 | [모의고사](https://school.programmers.co.kr/learn/courses/30/lessons/42840) | 미분류 | 2026-10-21 | ✅ |
 | 42889 | [실패율](https://school.programmers.co.kr/learn/courses/30/lessons/42889) | 미분류 | 2026-10-21 | ✅ |
@@ -127,7 +134,7 @@
 | 64061 | [크레인 인형뽑기 게임](https://school.programmers.co.kr/learn/courses/30/lessons/64061) | 미분류 | 2026-10-23 | ✅ |
 | 67256 | [［카카오 인턴］ 키패드 누르기](https://school.programmers.co.kr/learn/courses/30/lessons/67256) | 미분류 | 2026-10-02 | ✅ |
 | 68644 | [두 개 뽑아서 더하기](https://school.programmers.co.kr/learn/courses/30/lessons/68644) | 미분류 | 2026-10-20 | ✅ |
-| 92334 | [신고 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334) | 미분류 | 2025-05-30 | ✅ |
+| 92334 | [신고 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334) | 미분류 | 2026-11-17 | ✅ |
 
 #### Level 2
 | **문제 번호** | **문제 이름** | **분류** | **풀이 날짜** | **해결 여부** |
@@ -135,6 +142,7 @@
 | 12909 | [올바른 괄호](https://school.programmers.co.kr/learn/courses/30/lessons/12909) | 미분류 | 2025-01-16 | ✅ |
 | 131115 | [가격이 제일 비싼 식품의 정보 출력하기](https://school.programmers.co.kr/learn/courses/30/lessons/131115) | 미분류 | 2026-09-27 | ✅ |
 | 131120 | [3월에 태어난 여성 회원 목록 출력하기](https://school.programmers.co.kr/learn/courses/30/lessons/131120) | 미분류 | 2026-08-08 | ✅ |
+| 131127 | [할인 행사](https://school.programmers.co.kr/learn/courses/30/lessons/131127) | 미분류 | 2026-11-08 | ✅ |
 | 131530 | [가격대 별 상품 개수 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/131530) | 미분류 | 2026-09-27 | ✅ |
 | 131533 | [상품 별 오프라인 매출 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/131533) | 미분류 | 2026-09-26 | ✅ |
 | 131536 | [재구매가 일어난 상품과 회원 리스트 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/131536) | 미분류 | 2026-08-08 | ✅ |
@@ -157,6 +165,7 @@
 | 42586 | [기능개발](https://school.programmers.co.kr/learn/courses/30/lessons/42586) | 스택, 큐, 구현 | 2026-10-24 | ✅ |
 | 42587 | [프로세스](https://school.programmers.co.kr/learn/courses/30/lessons/42587) | 미분류 | 2025-01-20 | ✅ |
 | 42839 | [소수 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/42839) | 미분류 | 2025-11-19 | ✅ |
+| 42888 | [오픈채팅방](https://school.programmers.co.kr/learn/courses/30/lessons/42888) | 미분류 | 2026-11-09 | ✅ |
 | 42890 | [후보키](https://school.programmers.co.kr/learn/courses/30/lessons/42890) | 미분류 | 2025-12-17 | ✅ |
 | 43165 | [타겟 넘버](https://school.programmers.co.kr/learn/courses/30/lessons/43165) | 미분류 | 2025-11-19 | ✅ |
 | 49994 | [방문 길이](https://school.programmers.co.kr/learn/courses/30/lessons/49994) | 미분류 | 2026-10-22 | ✅ |
