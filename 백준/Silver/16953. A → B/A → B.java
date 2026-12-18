@@ -1,39 +1,51 @@
-import java.io.BufferedReader;
-import java.io.IOException;
-import java.io.InputStreamReader;
-import java.util.StringTokenizer;
+
+import java.io.*;
+import java.util.*;
 
 public class Main {
-
     public static void main(String[] args) throws IOException {
-        BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(System.in));
-        StringTokenizer stringTokenizer = new StringTokenizer(bufferedReader.readLine());
-        int A = Integer.parseInt(stringTokenizer.nextToken());
-        int B = Integer.parseInt(stringTokenizer.nextToken());
-        int answer = 1;
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        StringTokenizer st = new StringTokenizer(br.readLine());
+        int start = Integer.parseInt(st.nextToken());
+        int target = Integer.parseInt(st.nextToken());
 
-        while (B != A){
-            if(B < A){
-                answer = -1;
-                break;
+        long num = bfs(start, target);
+        System.out.println(num);
+
+    }
+
+    public static long bfs(int start, int target) {
+
+        Deque<long[]> q = new ArrayDeque<>();
+        long[] arr = {start, 1};
+
+        q.add(arr);
+
+        while (!q.isEmpty()) {
+            long[] cur = q.poll();
+
+            long num1 = cur[0] * 2;
+            long num2 = cur[0] * 10 + 1;
+            long count = cur[1] + 1;
+
+
+            if (num1 == target) {
+                return count;
+            } else if (num2 == target) {
+                return count;
             }
 
-            if(B % 2 == 0){
-                B /= 2;
-                answer++;
+            if (num1 <= target) {
+                q.add(new long[]{num1, count});
+            }
 
-            }else if(B % 10 == 1){
-                B /= 10;
-                answer++;
-
-            }else {
-                answer = -1;
-                break;
+            if (num2 <= target) {
+                q.add(new long[]{num2, count});
             }
 
         }
 
-        System.out.println(answer);
-    }
+        return -1;
 
+    }
 }
