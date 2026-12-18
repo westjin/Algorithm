@@ -69,6 +69,7 @@
 | 2583 | [영역 구하기](https://www.acmicpc.net/problem/2583) | 미분류 | 2026-12-04 | ✅ |
 | 2606 | [바이러스](https://www.acmicpc.net/problem/2606) | 미분류 | 2026-11-29 | ✅ |
 | 2630 | [색종이 만들기](https://www.acmicpc.net/problem/2630) | 미분류 | 2025-05-05 | ✅ |
+| 2644 | [촌수계산](https://www.acmicpc.net/problem/2644) | 미분류 | 2026-12-18 | ✅ |
 | 2667 | [단지번호붙이기](https://www.acmicpc.net/problem/2667) | 미분류 | 2026-11-29 | ✅ |
 | 2751 | [수 정렬하기 2](https://www.acmicpc.net/problem/2751) | 미분류 | 2025-01-06 | ✅ |
 | 2805 | [나무 자르기](https://www.acmicpc.net/problem/2805) | 미분류 | 2025-05-18 | ✅ |
