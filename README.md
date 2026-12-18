@@ -57,6 +57,7 @@
 | 1940 | [주몽](https://www.acmicpc.net/problem/1940) | 미분류 | 2024-12-29 | ✅ |
 | 1992 | [쿼드트리](https://www.acmicpc.net/problem/1992) | 미분류 | 2025-05-06 | ✅ |
 | 2018 | [수들의 합 5](https://www.acmicpc.net/problem/2018) | 미분류 | 2024-12-29 | ✅ |
+| 2108 | [통계학](https://www.acmicpc.net/problem/2108) | 미분류 | 2026-12-18 | ✅ |
 | 2164 | [카드2](https://www.acmicpc.net/problem/2164) | 미분류 | 2025-01-01 | ✅ |
 | 2178 | [미로 탐색](https://www.acmicpc.net/problem/2178) | 미분류 | 2026-11-29 | ✅ |
 | 2346 | [풍선 터뜨리기](https://www.acmicpc.net/problem/2346) | 미분류 | 2026-11-27 | ✅ |
