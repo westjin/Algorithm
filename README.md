@@ -41,6 +41,7 @@
 | 11866 | [요세푸스 문제 0](https://www.acmicpc.net/problem/11866) | 미분류 | 2026-11-27 | ✅ |
 | 1260 | [DFS와 BFS](https://www.acmicpc.net/problem/1260) | 미분류 | 2026-11-29 | ✅ |
 | 12891 | [DNA 비밀번호](https://www.acmicpc.net/problem/12891) | 미분류 | 2025-01-01 | ✅ |
+| 1325 | [효율적인 해킹](https://www.acmicpc.net/problem/1325) | 미분류 | 2026-12-23 | ✅ |
 | 13305 | [주유소](https://www.acmicpc.net/problem/13305) | 미분류 | 2025-06-05 | ✅ |
 | 1389 | [케빈 베이컨의 6단계 법칙](https://www.acmicpc.net/problem/1389) | 미분류 | 2026-12-18 | ✅ |
 | 1427 | [소트인사이드](https://www.acmicpc.net/problem/1427) | 미분류 | 2025-01-02 | ✅ |
