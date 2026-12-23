@@ -46,6 +46,7 @@
 | 1427 | [소트인사이드](https://www.acmicpc.net/problem/1427) | 미분류 | 2025-01-02 | ✅ |
 | 14501 | [퇴사](https://www.acmicpc.net/problem/14501) | 미분류 | 2025-04-24 | ✅ |
 | 1463 | [1로 만들기](https://www.acmicpc.net/problem/1463) | 미분류 | 2025-04-21 | ✅ |
+| 14940 | [쉬운 최단거리](https://www.acmicpc.net/problem/14940) | 미분류 | 2026-12-23 | ✅ |
 | 15649 | [N과 M （1）](https://www.acmicpc.net/problem/15649) | 미분류 | 2025-03-22 | ✅ |
 | 15787 | [기차가 어둠을 헤치고 은하수를](https://www.acmicpc.net/problem/15787) | 미분류 | 2025-06-11 | ✅ |
 | 1629 | [곱셈](https://www.acmicpc.net/problem/1629) | 미분류 | 2025-05-05 | ✅ |
