@@ -53,6 +53,7 @@
 | 1654 | [랜선 자르기](https://www.acmicpc.net/problem/1654) | 미분류 | 2025-05-18 | ✅ |
 | 16953 | [A → B](https://www.acmicpc.net/problem/16953) | 미분류 | 2026-12-18 | ✅ |
 | 1780 | [종이의 개수](https://www.acmicpc.net/problem/1780) | 미분류 | 2025-05-01 | ✅ |
+| 18352 | [특정 거리의 도시 찾기](https://www.acmicpc.net/problem/18352) | 미분류 | 2026-12-23 | ✅ |
 | 1874 | [스택 수열](https://www.acmicpc.net/problem/1874) | 미분류 | 2025-01-01 | ✅ |
 | 1920 | [수 찾기](https://www.acmicpc.net/problem/1920) | 미분류 | 2025-04-05 | ✅ |
 | 1926 | [그림](https://www.acmicpc.net/problem/1926) | 미분류 | 2026-12-18 | ✅ |
