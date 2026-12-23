@@ -83,6 +83,7 @@
 | 5014 | [스타트링크](https://www.acmicpc.net/problem/5014) | 미분류 | 2026-12-23 | ✅ |
 | 8911 | [거북이](https://www.acmicpc.net/problem/8911) | 미분류 | 2025-05-08 | ✅ |
 | 9095 | [1， 2， 3 더하기](https://www.acmicpc.net/problem/9095) | 미분류 | 2025-04-22 | ✅ |
+| 9372 | [상근이의 여행](https://www.acmicpc.net/problem/9372) | 미분류 | 2026-12-23 | ✅ |
 
 #### Gold
 | **문제 번호** | **문제 이름** | **분류** | **풀이 날짜** | **해결 여부** |
