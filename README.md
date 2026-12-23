@@ -78,6 +78,7 @@
 | 28279 | [덱 2](https://www.acmicpc.net/problem/28279) | 미분류 | 2026-11-27 | ✅ |
 | 3005 | [크로스워드 퍼즐 쳐다보기](https://www.acmicpc.net/problem/3005) | 미분류 | 2025-06-24 | ✅ |
 | 4963 | [섬의 개수](https://www.acmicpc.net/problem/4963) | 미분류 | 2026-12-04 | ✅ |
+| 5014 | [스타트링크](https://www.acmicpc.net/problem/5014) | 미분류 | 2026-12-23 | ✅ |
 | 8911 | [거북이](https://www.acmicpc.net/problem/8911) | 미분류 | 2025-05-08 | ✅ |
 | 9095 | [1， 2， 3 더하기](https://www.acmicpc.net/problem/9095) | 미분류 | 2025-04-22 | ✅ |
 
