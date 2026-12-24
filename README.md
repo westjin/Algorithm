@@ -14,6 +14,7 @@
 | 10808 | [알파벳 개수](https://www.acmicpc.net/problem/10808) | 미분류 | 2026-12-23 | ✅ |
 | 10989 | [수 정렬하기 3](https://www.acmicpc.net/problem/10989) | 미분류 | 2025-01-06 | ✅ |
 | 11653 | [소인수분해](https://www.acmicpc.net/problem/11653) | 미분류 | 2025-03-22 | ✅ |
+| 11719 | [그대로 출력하기 2](https://www.acmicpc.net/problem/11719) | 미분류 | 2026-12-24 | ✅ |
 | 11720 | [숫자의 합](https://www.acmicpc.net/problem/11720) | 수학, 구현 | 2024-12-11 | ✅ |
 | 11721 | [열 개씩 끊어 출력하기](https://www.acmicpc.net/problem/11721) | 미분류 | 2026-12-18 | ✅ |
 | 1546 | [평균](https://www.acmicpc.net/problem/1546) | 수학, 구현 | 2024-12-11 | ✅ |
