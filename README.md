@@ -18,6 +18,7 @@
 | 11721 | [열 개씩 끊어 출력하기](https://www.acmicpc.net/problem/11721) | 미분류 | 2026-12-18 | ✅ |
 | 1546 | [평균](https://www.acmicpc.net/problem/1546) | 수학, 구현 | 2024-12-11 | ✅ |
 | 1978 | [소수 찾기](https://www.acmicpc.net/problem/1978) | 미분류 | 2025-03-21 | ✅ |
+| 2446 | [별 찍기 － 9](https://www.acmicpc.net/problem/2446) | 미분류 | 2026-12-24 | ✅ |
 | 2609 | [최대공약수와 최소공배수](https://www.acmicpc.net/problem/2609) | 미분류 | 2025-03-22 | ✅ |
 | 2745 | [진법 변환](https://www.acmicpc.net/problem/2745) | 미분류 | 2026-12-23 | ✅ |
 | 2747 | [피보나치 수](https://www.acmicpc.net/problem/2747) | 미분류 | 2026-12-24 | ✅ |
